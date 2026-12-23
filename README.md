@@ -1,3 +1,5 @@
+> このリポジトリはKOZOTAIでのEventAPIが非推奨となったため、今後メンテナンスがされません。
+> 
 # kozotai-slack
 
 Slack のメッセージ・ファイルを受け取り、KOZOTAI 会計に自動転送する Cloudflare Worker です。
